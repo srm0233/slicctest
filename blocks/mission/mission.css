@@ -1,0 +1,115 @@
+/* Mission block — "Your Work, Our Purpose" */
+.mission {
+  --mission-bg: #f4f4f4;
+  --mission-text: #222;
+  --mission-padding: 96px 54px;
+  --mission-gap: 48px;
+}
+
+/* Full-width background override */
+.mission-wrapper {
+  max-width: 100% !important;
+  padding: 0 !important;
+  background: #f4f4f4;
+}
+
+/* Remove section margin for full-bleed appearance */
+main > .section:has(.mission-wrapper) {
+  margin: 0;
+}
+
+.mission {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--mission-padding);
+  color: var(--mission-text);
+}
+
+/* Row layout: image left, text right */
+.mission > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mission-gap);
+  align-items: center;
+}
+
+@media (width >= 900px) {
+  .mission > div {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Image cell */
+.mission > div > div:first-child {
+  flex: 0 0 auto;
+}
+
+.mission > div > div:first-child picture img {
+  display: block;
+  width: 567px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Text cell */
+.mission > div > div:last-child {
+  flex: 1 1 auto;
+}
+
+.mission h2 {
+  font-family: var(--heading-font-family, sans-serif);
+  font-size: 44px;
+  font-weight: 300;
+  margin: 0 0 16px;
+  color: var(--mission-text);
+  line-height: 1.2;
+}
+
+.mission p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--mission-text);
+  margin: 0 0 24px;
+}
+
+.mission p a:any-link {
+  color: var(--mission-text);
+  text-decoration: underline;
+}
+
+.mission p a:hover {
+  color: var(--link-hover-color, #005b8e);
+}
+
+/* CTA button — secondary style with pill shape */
+main .mission a.button:any-link {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid var(--mission-text);
+  border-radius: 48px;
+  padding: 15px 24px;
+  color: var(--mission-text);
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  margin: 0;
+}
+
+main .mission a.button:any-link:hover {
+  background: var(--mission-text);
+  color: #fff;
+}
+
+/* Mobile adjustments */
+@media (width < 900px) {
+  .mission {
+    padding: 48px 24px;
+  }
+
+  .mission h2 {
+    font-size: 32px;
+  }
+}

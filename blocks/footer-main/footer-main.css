@@ -1,0 +1,135 @@
+/* Footer Main Block — logo, social icons, nav links */
+.footer-main-wrapper {
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.footer-main {
+  --footer-bg: #f4f4f4;
+  --footer-text: #222;
+  --footer-link: #222;
+  --footer-padding: 40px;
+
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  padding: var(--footer-padding);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Row: contains left cell (logo+social) and right cell (nav links) */
+.footer-main > div {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Left cell: logo + Follow Us + social icons */
+.footer-main > div > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer-main > div > div:first-child p img,
+.footer-main > div > div:first-child > p:first-child img {
+  width: 134px;
+  height: 36px;
+}
+
+.footer-main > div > div:first-child p {
+  margin: 0 0 12px;
+}
+
+.footer-main > div > div:first-child p strong {
+  font-weight: 300;
+  font-size: 18px;
+}
+
+/* Remove margin on image paragraph */
+.footer-main > div > div:first-child > p:first-child {
+  margin: 0;
+}
+
+.footer-main > div > div:first-child ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.footer-main > div > div:first-child ul li a {
+  color: var(--footer-link);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-main > div > div:first-child ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Right cell: Nav link columns */
+.footer-main > div > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.footer-main > div > div:last-child ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-main > div > div:last-child ul li {
+  margin-bottom: 8px;
+}
+
+.footer-main > div > div:last-child ul li a {
+  color: var(--footer-link);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-main > div > div:last-child ul li a:hover {
+  text-decoration: underline;
+  color: #005b8e;
+}
+
+/* Override EDS button styling in footer */
+footer .footer-main .button-container { display: inline; }
+footer .footer-main a.button:any-link {
+  background: none;
+  border: none;
+  color: var(--footer-link);
+  font-size: inherit;
+  font-weight: inherit;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  white-space: normal;
+  display: inline;
+}
+
+@media (width >= 900px) {
+  .footer-main > div {
+    flex-direction: row;
+    gap: 160px;
+    align-items: flex-start;
+  }
+
+  .footer-main > div > div:first-child {
+    flex-shrink: 0;
+    gap: 40px;
+  }
+
+  .footer-main > div > div:last-child {
+    flex-direction: row;
+    gap: 88px;
+    flex: 1;
+  }
+}

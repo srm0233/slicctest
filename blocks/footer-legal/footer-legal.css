@@ -1,0 +1,103 @@
+/* Footer Legal Block — bottom bar with legal links, copyright, country */
+.footer-legal-wrapper {
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.footer-legal {
+  --legal-bg: #fff;
+  --legal-text: #222;
+  --legal-font-size: 14px;
+
+  background: var(--legal-bg);
+  color: var(--legal-text);
+  font-size: var(--legal-font-size);
+  padding: 24px 40px;
+  line-height: 1.6;
+}
+
+/* Row */
+.footer-legal > div {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Legal links cell */
+.footer-legal > div > div:first-child p {
+  margin: 0;
+  line-height: 2.2;
+  word-spacing: 2px;
+}
+
+.footer-legal > div > div:first-child a {
+  color: var(--legal-text);
+  text-decoration: none;
+  font-size: var(--legal-font-size);
+}
+
+.footer-legal > div > div:first-child a:hover {
+  text-decoration: underline;
+  color: #005b8e;
+}
+
+/* Override button styling for footer links */
+footer .footer-legal .button-container { display: inline; }
+footer .footer-legal a.button:any-link {
+  background: none;
+  border: none;
+  color: var(--legal-text);
+  font-size: var(--legal-font-size);
+  font-weight: inherit;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  white-space: normal;
+  display: inline;
+}
+
+/* Copyright + country cell */
+.footer-legal > div > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-legal > div > div:last-child p {
+  margin: 0;
+  font-size: var(--legal-font-size);
+}
+
+.footer-legal > div > div:last-child a {
+  color: var(--legal-text);
+  text-decoration: none;
+  border: 1px solid #ccc;
+  padding: 4px 12px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.footer-legal > div > div:last-child a:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 900px) {
+  .footer-legal > div {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .footer-legal > div > div:first-child {
+    flex: 1;
+  }
+
+  .footer-legal > div > div:last-child {
+    align-items: flex-end;
+    text-align: right;
+    flex-shrink: 0;
+  }
+}

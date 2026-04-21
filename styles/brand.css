@@ -1,0 +1,12 @@
+:root {
+  --heading-font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body-font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --background-color: rgb(255, 255, 255);
+  --text-color: rgb(34, 34, 34);
+  --link-color: rgb(34, 34, 34);
+  --link-hover-color: #005b8e;
+  --section-padding: 0px;
+  --nav-height: 149px;
+}
+
+html, body { overflow: auto !important; }

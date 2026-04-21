@@ -1,0 +1,46 @@
+footer {
+  background-color: #fff;
+}
+
+footer .footer {
+  visibility: hidden;
+}
+
+footer .footer[data-block-status="loaded"] {
+  visibility: visible;
+}
+
+footer .footer > div {
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+footer .footer .section {
+  margin: 0;
+}
+
+footer .footer .section > div {
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* Disclaimer section — first section (no block, just plain text) */
+footer .footer > div > .section:first-child > div {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  font-size: 13.86px;
+  line-height: 1.44;
+  color: #222;
+}
+
+footer .footer > div > .section:first-child > div p {
+  margin: 0;
+}
+
+footer .footer > div > .section:first-child > div a {
+  color: #222;
+  text-decoration: underline;
+}
